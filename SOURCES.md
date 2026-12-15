@@ -44,6 +44,4 @@ The following sources were used for research:
 - **Purpose:** Independent news coverage of Google's business AI agent and its workplace applications.
 - **Source:** https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic
 
----
 
-**Note:** Sources should be checked for accuracy and used to verify claims made in our presentation.
