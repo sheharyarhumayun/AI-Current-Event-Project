@@ -1,1 +1,27 @@
+# AI Model 2 Evaluation
 
+## Group Members
+- Muhammad Ali
+- Sheharyar Humayun 
+
+## Prompt Used
+
+You are an independent evaluator. Review our project using the assignment requirements and grading rubric.
+
+Repository: [Paste GitHub repository URL]
+
+Public YouTube presentation: [Paste public YouTube URL]
+
+Grade these five categories, each worth 20 points:
+
+1. Content and presentation quality
+2. GitHub usage and collaboration
+3. AI evaluation setup
+4. AI grading reflection
+5. AI research assistance reflection
+
+Give a score out of 100. Explain the strengths, weaknesses, and improvements for each category. Use evidence from the repository and video. Do not assume missing work is complete.
+
+## Full AI Response
+
+[Paste the complete response from AI Model 2 here.]
