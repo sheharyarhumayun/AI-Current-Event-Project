@@ -1,8 +1,6 @@
-
 # Research: AI Agents and How They Are Changing the Workplace
 
 ## Group Members
-
 1. Sheharyar Humayun
 2. Muhammed Ali
 
@@ -18,22 +16,26 @@ For example, an AI agent could research a topic, organize information, prepare a
 
 ## 2. Recent Developments
 
-Google announced the global rollout of its Gemini business agent on December 9, 2026.
+On December 9, 2026, Google announced the global rollout of its Gemini agent for businesses.
 
 According to Google, the agent can:
+
 - Complete multi-step tasks.
 - Research and analyze information.
 - Work across different applications.
 - Continue working in the cloud.
 - Help teams coordinate their work.
 
-This demonstrates how AI is moving beyond answering questions toward completing workplace tasks.
+Google also introduced specialized coworker agents called "minis" to help individuals and teams with specific tasks.
 
-Source: https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
+This development demonstrates how AI is moving beyond answering questions toward completing workplace tasks.
+
+**Source:** [Google Cloud – Scaling the Gemini Agent for Every Business](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
 
 ## 3. How Are Businesses Using AI Agents?
 
 Businesses can use AI agents for:
+
 - Customer service and support.
 - Organizing information.
 - Preparing reports.
@@ -60,15 +62,21 @@ These applications can help employees spend more time on complex responsibilitie
 
 ## 6. Current Workplace Research
 
+### Microsoft Work Trend Index 2026
+
 Microsoft's 2026 Work Trend Index reported 15 times year-over-year growth in active agents across its Microsoft 365 ecosystem.
 
-This demonstrates the increasing adoption of AI agents in workplace environments.
+This highlights the growing use of AI agents in workplace environments.
 
-Source: https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization
+**Source:** [Microsoft – Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)
 
-McKinsey's 2026 State of AI report found that 40% of respondents from large organizations reported scaling AI agents.
+### McKinsey State of AI 2026
 
-Source: https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+McKinsey's August 2026 State of AI report found that 40% of respondents from organizations with annual revenues above $1 billion reported scaling AI agents in at least one business function, compared with 27% the previous year.
+
+This suggests that larger organizations are increasingly moving from experimenting with AI agents to using them in business operations.
+
+**Source:** [McKinsey – The State of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)
 
 ## 7. Conclusion
 
@@ -81,4 +89,3 @@ The future of work will likely involve humans and AI agents working together, wi
 ## 8. Discussion Question
 
 If AI agents become capable of performing most everyday workplace tasks, should businesses replace human workers with AI, or should AI always remain a tool that supports humans?
-
