@@ -17,7 +17,7 @@ This project explores how AI agents are changing the workplace, including their 
 - They raise concerns about reliability, privacy, security, and employment.
 
 ## Presentation
-**YouTube Video:** [Add your PUBLIC YouTube link]
+**YouTube Video:** [https://youtu.be/df14APyV_Ps]
 
 ## Discussion Question
 If AI agents become capable of performing most everyday workplace tasks, should businesses replace human workers with AI, or should AI always remain a tool that supports humans?
