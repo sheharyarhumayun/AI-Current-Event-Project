@@ -47,7 +47,7 @@ However, there are also concerns.
 
 One major concern is job displacement. As AI agents become more capable, some tasks previously performed by humans may become automated.
 
-Another concern is reliability and privacy. AI agents can make mistakes, and giving them access to company information creates security risks.
+Another concern is reliability and privacy, and security. AI agents can make mistakes, and giving them access to company information creates security risks.
 
 Businesses must therefore make sure AI agents are monitored and used responsibly.
 
