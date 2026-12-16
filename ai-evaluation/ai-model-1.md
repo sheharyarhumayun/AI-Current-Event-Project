@@ -47,3 +47,26 @@ The project covers the topic of AI agents and their impact on the workplace. It 
 The project addresses the main topic and demonstrates an understanding of how AI agents are changing workplaces. Further improvements to presentation delivery and project documentation would strengthen it.
 
 **Score:** To be completed by AI Model 1.
+
+
+# AI Model 2 Evaluation
+
+The project provides an overview of AI agents and explores their growing role in modern workplaces.
+
+**Strengths:**
+- Organized presentation structure.
+- Good coverage of workplace applications.
+- Balanced discussion of opportunities and risks.
+- Relevant recent industry developments.
+
+**Areas for Improvement:**
+- Provide stronger evidence for research claims.
+- Improve the clarity of some presentation explanations.
+- Demonstrate meaningful contributions from both group members.
+- Complete all required evaluation documentation.
+
+**Overall Assessment:**
+
+The project provides a useful introduction to workplace AI agents. Its research and presentation structure are relevant, but the final quality depends on the completed video, verified sources, and genuine collaboration evidence.
+
+**Score:** To be completed by AI Model 2.
